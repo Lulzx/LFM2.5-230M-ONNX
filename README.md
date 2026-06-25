@@ -25,6 +25,13 @@ tags:
 base_model:
   - LiquidAI/LFM2.5-230M
 ---
+> **⚠️ GitHub users**: The large ONNX weight files (`*.onnx_data`, hundreds of MB each) are hosted **only on Hugging Face**.
+> 
+> - Full model: https://huggingface.co/lulzx/LFM2.5-230M-ONNX
+> - Official: https://huggingface.co/LiquidAI/LFM2.5-230M-ONNX
+> 
+> This GitHub repository is kept light and contains only documentation, configuration files, the tokenizer, chat template, and the small `.onnx` graph definitions.
+
 
 <div align="center">
   <img 
